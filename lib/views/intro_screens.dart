@@ -95,6 +95,7 @@ class IntroScreens extends StatelessWidget {
           color: AppColors.primaryColor,
         ),
       ),
+
       dotsDecorator: DotsDecorator(
         activeColor: AppColors.primaryColor,
         color: Colors.grey,
@@ -106,7 +107,7 @@ class IntroScreens extends StatelessWidget {
       ),
       onDone: () => Navigator.pushReplacement(
         context,
-        MaterialPageRoute(builder: (context) =>  HomePage()),
+        MaterialPageRoute(builder: (context) => HomePage()),
       ),
     );
   }

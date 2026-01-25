@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:islami/views/home_page.dart';
 import 'package:islami/views/intro_screens.dart';
 
 void main() {

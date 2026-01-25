@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:islami/views/hadeth_screen.dart';
 import 'package:islami/views/quran_screen.dart';
+import 'package:islami/views/radio_screen.dart';
 import 'package:islami/views/sebha_screen.dart';
 import 'package:islami/widgets/colors.dart';
 
@@ -18,7 +19,7 @@ class _HomePageState extends State<HomePage> {
     QuranScreen(),
     HadethScreen(),
     SebhaScreen(),
-    Center(child: Text('Radio Screen')),
+    RadioScreen(),
     Center(child: Text('Time Screen')),
   ];
   @override

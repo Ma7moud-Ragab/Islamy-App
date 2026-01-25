@@ -119,7 +119,7 @@ class _QuranScreenState extends State<QuranScreen> {
                     shrinkWrap: true,
                     itemBuilder: (context, index) {
                       SuraModel sura = filteredSuras[index];
-                      int suraIndex = allSuras.indexOf(sura);
+                      // int suraIndex = allSuras.indexOf(sura);
                       return Column(
                         children: [
                           quran_item(allSuras.indexOf(sura) + 1),
