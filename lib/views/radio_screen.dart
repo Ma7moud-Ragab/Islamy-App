@@ -23,7 +23,7 @@ class _RadioScreenState extends State<RadioScreen> {
                 child: Image(image: AssetImage('assets/images/islami.png')),
               ),
               SizedBox(height: 20),
-              MySegmentedButtons()
+              
             ],
           ),
         ),
